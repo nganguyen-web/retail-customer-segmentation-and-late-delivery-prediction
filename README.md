@@ -42,7 +42,7 @@ Retail businesses face two core challenges in maximizing profitability and custo
 | Logistic Regression | **78.40%** | **0.5097** | 0.1432 | 0.2236 |
 | Decision Tree (`max_depth=5`) | 77.54% | 0.4595 | **0.1937** | **0.2726** |
 
-* **Top Operational Drivers of Late Shipping:**
+* **Key Predictors and Operational Risk Factors of Late Shipping:**
   1. **Warehouse Load Index (`warehouse_load_index`):** The strongest predictor across both models (Decision Tree feature importance: **50.6%**; Logistic Regression coef: **+0.715**).
   2. **Inventory Risk Flag (`inventory_risk_flag`):** Orders flagged with inventory risk are substantially more likely to ship late (Decision Tree importance: **35.4%**).
   3. **Peak Seasonality & Fulfillment Center:** Late rates spike in **November (31.57%)** and **December (28.84%)**, with the **Albany** center showing the highest delay rate (**25.47%**).
