@@ -48,10 +48,10 @@ Retail businesses face two core challenges in maximizing profitability and custo
   3. **Peak Seasonality & Fulfillment Center:** Late rates spike in **November (31.57%)** and **December (28.84%)**, with the **Albany** center showing the highest delay rate (**25.47%**).
  
 * **Model Evaluation & Limitations**
-- Although **Logistic Regression** achieved the **highest accuracy (78.40%)**, its improvement over the **majority-class baseline** was **marginal (+0.12 percentage points).**
-- The **Decision Tree** achieved **higher recall (19.37%)** and **F1-score (0.2726)**, making it **comparatively more suitable** for identifying **at-risk orders** when missed late shipments are costly.
-- However, both models demonstrated **limited sensitivity to late shipments**, highlighting the challenges of **class imbalance.** Their current performance supports exploratory risk analysis rather than immediate production deployment.
-- **Future improvements** could include **class weighting, decision threshold optimization, additional operational features, and time-series cross-validation.**
+Although **Logistic Regression** achieved the **highest accuracy (78.40%)**, its improvement over the **majority-class baseline** was **marginal (+0.12 percentage points).**
+The **Decision Tree** achieved **higher recall (19.37%)** and **F1-score (0.2726)**, making it **comparatively more suitable** for identifying **at-risk orders** when missed late shipments are costly.
+However, both models demonstrated **limited sensitivity to late shipments**, highlighting the challenges of **class imbalance.** Their current performance supports exploratory risk analysis rather than immediate production deployment.
+**Future improvements** could include **class weighting, decision threshold optimization, additional operational features, and time-series cross-validation.**
 
 ---
 
