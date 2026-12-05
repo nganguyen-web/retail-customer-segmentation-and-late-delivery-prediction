@@ -11,7 +11,7 @@ Retail businesses face two core challenges in maximizing profitability and custo
 ---
 
 ## 2. Dataset & Tech Stack
-* **Database:** Relational SQLite database (`customers`, `orders`, `order_items`) covering **1,869 active customers** and **13,500 delivered orders**.
+* **Database:** A relational SQLite database containing **17,000 initial retail orders** across three tables (customers, orders, order_items). After filtering for delivered orders, **13,500 orders** and **1,869 active customers** were retained for analysis.
 * **Data Extraction & Feature Engineering:** SQL (CTEs, aggregations, date/time features).
 * **Machine Learning & Analytics (Python):** `pandas`, `numpy`, `scikit-learn` (StandardScaler, K-Means, Logistic Regression, Decision Tree), `matplotlib`.
 
@@ -28,7 +28,7 @@ Retail businesses face two core challenges in maximizing profitability and custo
 | **Cluster 0: Standard Buyers** | 1,502 (80.4%) | 5.45 | 47.19 | \$29,041.35 |
 | **Cluster 1: High-Value VIPs** | 367 (19.6%) | 14.49 | 396.78 | \$249,187.76 |
 
-> **Insight:** Roughly **20% of customers (Cluster 1)** generate over **8.5x higher average spend** than standard buyers, validating a strong Pareto-like revenue concentration.
+> **Insight:** **High-value customers** account for **only 19.6%** of the customer base but contribute **approximately 67.7% of total spending**, with an **average spend 8.58 times higher** than that of standard buyers. This concentration highlights the importance of targeted retention and differentiated customer engagement strategies.
 
 ---
 
