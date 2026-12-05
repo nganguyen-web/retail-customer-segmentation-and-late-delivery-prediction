@@ -47,11 +47,11 @@ Retail businesses face two core challenges in maximizing profitability and custo
   2. **Inventory Risk Flag (`inventory_risk_flag`):** Orders flagged with inventory risk are substantially more likely to ship late (Decision Tree importance: **35.4%**).
   3. **Peak Seasonality & Fulfillment Center:** Late rates spike in **November (31.57%)** and **December (28.84%)**, with the **Albany** center showing the highest delay rate (**25.47%**).
  
-**Model Evaluation & Limitations**
-- Although **Logistic Regression** achieved the **highest accuracy (78.40%)**, its improvement over the **majority-class baseline** was **marginal (+0.12 percentage points).**
-- The **Decision Tree** achieved **higher recall (19.37%)** and **F1-score (0.2726)**, making it **comparatively more suitable** for identifying **at-risk orders** when missed late shipments are costly.
-- However, both models demonstrated **limited sensitivity to late shipments**, highlighting the challenges of **class imbalance.** Their current performance supports exploratory risk analysis rather than immediate production deployment.
-- **Future improvements** could include **class weighting, decision threshold optimization, additional operational features, and time-series cross-validation.**
+* **Model Evaluation & Limitations**
+  * Although **Logistic Regression** achieved the **highest accuracy (78.40%)**, its improvement over the **majority-class baseline** was **marginal (+0.12 percentage points).**
+  * The **Decision Tree** achieved **higher recall (19.37%)** and **F1-score (0.2726)**, making it **comparatively more suitable** for identifying **at-risk orders** when missed late shipments are costly.
+  * However, both models demonstrated **limited sensitivity to late shipments**, highlighting the challenges of **class imbalance.** Their current performance supports exploratory risk analysis rather than immediate production deployment.
+  * **Future improvements** could include **class weighting, decision threshold optimization, additional operational features, and time-series cross-validation.**
 
 ---
 
@@ -60,12 +60,12 @@ Retail businesses face two core challenges in maximizing profitability and custo
 2. **Dynamic Warehouse Capacity Scaling:** Implement automated alerts when `warehouse_load_index` crosses critical thresholds and pre-allocate temporary staffing in **November–December**, prioritizing the **Albany** fulfillment center.
 3. **Proactive Inventory Risk Buffering:** Trigger earlier stock replenishment or set realistic delivery expectations at checkout when `inventory_risk_flag = 1`.
 
-| **Business Strategy** |	**Evaluation Metrics** |
+| Business Strategy |	Evaluation Metrics |
 | :--- | :---: |
-| VIP Loyalty & Retention |	Customer retention rate, repeat purchase rate, revenue per customer |
-| Warehouse Capacity Scaling | Late-shipment rate, on-time delivery rate, fulfillment time |
-| Inventory Risk Buffering | Stockout rate, inventory-related delays, order fulfillment rate |
-| Predictive Risk Alerts | Recall, precision, F1-score, cost of missed delays |
+| **VIP Loyalty & Retention** |	Customer retention rate, repeat purchase rate, revenue per customer |
+| **Warehouse Capacity Scaling** | Late-shipment rate, on-time delivery rate, fulfillment time |
+| **Inventory Risk Buffering** | Stockout rate, inventory-related delays, order fulfillment rate |
+| **Predictive Risk Alerts** | Recall, precision, F1-score, cost of missed delays |
 
 ---
 
